@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I build open-source stuff here mainly on my Linux desktops
+I build open-source stuff here.
 
 ## 🛠 Some Tools I like
 
