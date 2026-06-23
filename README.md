@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I build open-source stuff here.
+I build open-source stuff here. I also build useful open-source tools under [Kono](https://github.com/getkono).
 
 ## 🛠 Some Tools I like
 
