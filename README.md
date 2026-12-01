@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I build open-source stuff here.
+I work on the security and safety of LLM agents. I also build open-source stuff here.
 
 ## 🛠 Some Tools I like
 
