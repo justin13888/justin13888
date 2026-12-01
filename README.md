@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I build open-source stuff here. I also build useful open-source tools under [Kono](https://github.com/getkono).
+I build open-source stuff here.
 
 ## 🛠 Some Tools I like
 
@@ -33,14 +33,12 @@ I build open-source stuff here. I also build useful open-source tools under [Kon
 [![Solid](https://img.shields.io/badge/Solid-2C4F7C?style=flat&logo=solid&logoColor=white)](https://www.solidjs.com/)
 
 
-[![Docker](https://img.shields.io/badge/Docker-46a2f1?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
-![RedHat OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)
+[![Docker](https://img.shields.io/badge/Docker-46a2f1?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
 
 #### Machine Learning / Data Science
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Tensorflow](https://img.shields.io/badge/Tensorflow-FF6F00?style=flat&logo=tensorflow&logoColor=white)](https://github.com/tensorflow/tensorflow)
 [![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat&logo=huggingface&logoColor=white)](https://github.com/huggingface/transformers)
 [![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)](https://spark.apache.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)](https://jupyter.org/)
