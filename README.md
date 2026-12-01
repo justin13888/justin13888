@@ -8,11 +8,12 @@ I build open-source stuff here.
 
 [![Arch Linux](https://img.shields.io/badge/OS-Arch%20Linux-4492d1?labelColor=111111&style=flat&logo=arch-linux&logoColor=white)](https://archlinux.org/)
 [![Fedora](https://img.shields.io/badge/OS-Fedora-65a1da?labelColor=111111&style=flat&logo=fedora&logoColor=white)](https://getfedora.org/)
-[![Alpine](https://img.shields.io/badge/Server_OS-Rocky%20Linux-43b47c?labelColor=111111&style=flat&logo=rocky-linux&logoColor=white)](https://alpinelinux.org/)
+[![AlmaLinux](https://img.shields.io/badge/Server_OS-AlmaLinux-43b47c?labelColor=111111&style=flat&logo=almalinux&logoColor=white)](https://almalinux.org/)
 [![VS Code](https://img.shields.io/badge/Editor-VS_Code-0078D4?labelColor=111111&style=flat&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
 [![Neovim](https://img.shields.io/badge/Editor-Neovim-57A143?labelColor=111111&style=flat&logo=neovim&logoColor=white)](https://github.com/neovim/neovim)
+[![Karet](https://img.shields.io/badge/Editor-Karet-B7410E?labelColor=111111&style=flat)](https://github.com/getkono/karet)
 
-[![Alacritty](https://img.shields.io/badge/Emulator-Alacritty-F46D01?labelColor=111111&style=flat&logo=windowsterminal&logoColor=white)](https://alacritty.org/)
+[![Ghostty](https://img.shields.io/badge/Emulator-Ghostty-3551F3?labelColor=111111&style=flat&logo=ghostty&logoColor=white)](https://ghostty.org/)
 [![ZSH](https://img.shields.io/badge/Terminal-ZSH-4EAA25?labelColor=111111&style=flat&logo=gnu-bash&logoColor=white)](https://github.com/zsh-users/zsh)
 [![Starship](https://img.shields.io/badge/Shell%20Prompt-Starship-DD0B78?labelColor=111111&style=flat&logo=starship&logoColor=white)](https://starship.rs/)
 
@@ -23,6 +24,7 @@ I build open-source stuff here.
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 [![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)](https://www.java.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Golang](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)](https://go.dev/)
 
 ### Web
@@ -40,5 +42,6 @@ I build open-source stuff here.
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat&logo=huggingface&logoColor=white)](https://github.com/huggingface/transformers)
+[![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat&logo=vllm&logoColor=white)](https://github.com/vllm-project/vllm)
 [![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)](https://spark.apache.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)](https://jupyter.org/)
